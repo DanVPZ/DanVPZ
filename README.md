@@ -1,44 +1,34 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=7B68EE&height=120&section=header"/>
+# Dan Pirlitu
 
-# Hola👋, bienvenido a mi perfil!
+Full stack developer in Madrid. I work with Python, React and TypeScript, and I build agents and
+automations on top of language models. I finished a two-year higher vocational degree in web
+development (DAW) in 2026, and I'm looking for my first developer job: remote, or in Madrid.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=A020F0&size=27&center=false&lines=Mi+nombre+es+Dan+Pirlitu;Aprendiendo+Python+:);Estudiante+de+DAW"/>
+## What I've built
 
- <p>- <i>Estoy estudiando un GS de Desarrollo de Aplicaciones Web. Interesado en el desarrollo backend, principalmente Python.  </i></p>
+**[IraIA](https://iraia.life)** (formerly AmaIA), in production. A voice device for older people who
+live alone, and a web app for their families. I build and maintain it with a partner: the backend on
+Render, the web app on Vercel, speech and language models from OpenAI, and a device that does not go
+silent when the internet drops. The code is private; I'm happy to talk through it.
 
-<img src="https://media.tenor.com/pPoUmi0Z1fUAAAAC/cat-pet.gif" width="45%" align="right" />
+**Warehouse app for a town council**, delivered and in use. A desktop app that brings the stock of
+several departments together, built during a 400-hour internship. Tauri, React, TypeScript and SQLite.
 
-## ⚡🙋‍♂️ Sobre mí
+**[elmono](https://github.com/DanVPZ/elmono)**, open source. A terminal assistant that repairs a Linux
+install using free AI models. A small Python proxy moves to the next model when one runs out of quota.
 
-</br>
+**A job search pipeline**, private. It collects offers from several sites, has a language model score
+them against my profile, and stores them in SQLite. It runs on systemd timers.
 
-- 🌱 Estudiando Python y Java
-- 📫 Contacto: danpirlitu13@gmail.com
+## What I work with
 
-<hr>
+- **Most of the time:** Python, FastAPI, React, Next.js, TypeScript, Linux, systemd, LLM agents
+- **Comfortable with:** PostgreSQL, SQLite, Docker, Java
 
-<!-- [!Ashutosh's github activity graph](https://github-readme-activity-graph.cyclic.app/graph?username=DanVPZ&bg_color=0d1117&color=7B68EE&line=7B68EE&point=ff9494&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DanVPZ&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
-</p>
-<div>
-<div align="center">  
-  <img width="49%" height="160px" src="https://github-readme-stats.vercel.app/api?username=DanVPZ&show_icons=true&count_private=true&hide_border=true&title_color=9932CC&icon_color=9932CC&text_color=c9d1d9&bg_color=0d1117" alt="DanVPZ github stats" /> 
-  <img width="41%" height="160px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanVPZ&layout=compact&hide_border=true&title_color=9932CC&text_color=EE82EE&bg_color=0d1117" />
-</div>
-<div>
+I use AI to write code every day, and I review all of it before it reaches production.
 
-<div align="center"> 
-<a href = "mailto:danpirlitu13@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/danpirlitu/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 30px" target="_blank"></a> 
-<a href="https://stackoverflow.com/users/19667034/danvpz" target="_blank"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white"
- </div>
- 
-<div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
+## Contact
 
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{DanVPZ}/count.svg" /></p> 
-<br>
-</div>
- 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=7B68EE&height=120&section=footer"/>
+[danpirlitu13@gmail.com](mailto:danpirlitu13@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dan-pirlitu)
+
+I speak Spanish, Romanian and English.
