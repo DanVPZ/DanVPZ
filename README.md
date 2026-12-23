@@ -10,12 +10,13 @@ first developer job: remote, or in Madrid.
 
 This is what I'm best at. I work with AI agents every day, and I also build the tools around them.
 
-- **Every day:** Claude and Claude Code, from small fixes to long tasks that run on their own. I review
-  all the code before it reaches production.
+- **Every day:** Claude, mostly Opus, and Claude Code, from small fixes to long tasks that run on their
+  own. I review all the code before it reaches production.
 - **Other tools:** ChatGPT, Cursor, OpenCode, Codex and GitHub Copilot.
-- **Other models:** Gemini, DeepSeek, Grok, Kimi, and Qwen, which I run on my own GPU with llama.cpp.
-- **Inside products:** voice assistants, agents that use tools, and language models that score and
-  sort data.
+- **Other models:** Gemini, DeepSeek, Grok, Kimi, Nemotron and Qwen.
+- **On my own GPU:** Qwen with llama.cpp and Ollama, Whisper for speech, Stable Diffusion for images.
+- **What I build with it:** voice assistants on the OpenAI API, agents that use tools, an MCP client that
+  drives Roblox Studio, and pipelines where a language model scores and sorts data.
 
 ## What I've built
 
