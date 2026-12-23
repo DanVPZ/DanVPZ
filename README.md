@@ -10,12 +10,11 @@ first developer job: remote, or in Madrid.
 
 This is what I'm best at. I work with AI agents every day, and I also build the tools around them.
 
-- **Coding agents:** mostly Claude Code and OpenCode, and also Codex, from small fixes to long tasks that
-  run on their own. I review all the code before it reaches production.
-- **Many models:** Claude, GPT, Gemini and open models, including ones I run on my own GPU with
-  llama.cpp. I choose by quality, cost and quota.
-- **Assistants and research:** Claude, ChatGPT, and Gemini with custom Gems and Gemini Notebook.
-- **AI inside products:** voice assistants, agents that use tools, and language models that score and
+- **Every day:** Claude and Claude Code, from small fixes to long tasks that run on their own. I review
+  all the code before it reaches production.
+- **Also:** ChatGPT, Cursor, OpenCode, Codex, GitHub Copilot and Gemini.
+- **On my own GPU:** open models with llama.cpp.
+- **Inside products:** voice assistants, agents that use tools, and language models that score and
   sort data.
 
 ## What I've built
