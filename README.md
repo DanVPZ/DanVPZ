@@ -9,8 +9,8 @@ development (DAW) in 2026, and I'm looking for my first developer job: remote, o
 **[IraIA](https://iraia.life)** (formerly AmaIA), in production. A voice device for older people who
 live alone, and a web app for their families. I build and maintain it with a partner: a FastAPI and
 PostgreSQL backend on Render, a Next.js web app on Vercel, speech and language models from OpenAI, and
-a Raspberry Pi device that does not go silent when the internet drops. The code is private; I'm happy
-to talk through it.
+a Raspberry Pi device with a local voice that takes over when the speech API fails. The code is private;
+I'm happy to talk through it.
 
 **Warehouse app for a town council**, delivered and in use. A desktop app that brings the stock of
 several departments together, built during a 400-hour internship. Tauri, React, TypeScript and SQLite.
