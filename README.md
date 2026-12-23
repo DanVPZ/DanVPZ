@@ -1,8 +1,21 @@
 # Dan Pirlitu
 
-Full stack developer in Madrid. I work with Python, React and TypeScript, and I build agents and
-automations on top of language models. I finished a two-year higher vocational degree in web
-development (DAW) in 2026, and I'm looking for my first developer job: remote, or in Madrid.
+I build AI agents and the products around them: the backend, the web app and, in one case, the device
+that sits in someone's living room. Python, React and TypeScript, from Madrid.
+
+I finished a two-year higher vocational degree in web development (DAW) in 2026, and I'm looking for my
+first developer job: remote, or in Madrid.
+
+## Working with AI
+
+This is what I'm best at. I work with AI agents every day, and I also build the tools around them.
+
+- **Coding agents:** Claude Code and OpenCode, from small fixes to long tasks that run on their own. I review
+  all the code before it reaches production.
+- **Many models:** Claude, OpenAI and open models, including ones I run on my own GPU with
+  llama.cpp. I choose by quality, cost and quota.
+- **AI inside products:** voice assistants, agents that use tools, and language models that score and
+  sort data.
 
 ## What I've built
 
@@ -25,8 +38,6 @@ them against my profile, and stores them in SQLite. It runs on systemd timers.
 
 - **Most of the time:** Python, FastAPI, React, Next.js, TypeScript, Linux, systemd, LLM agents
 - **Comfortable with:** PostgreSQL, SQLite, Docker, Java
-
-I use AI to write code every day, and I review all of it before it reaches production.
 
 ## Contact
 
