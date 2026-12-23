@@ -12,8 +12,8 @@ This is what I'm best at. I work with AI agents every day, and I also build the 
 
 - **Every day:** Claude and Claude Code, from small fixes to long tasks that run on their own. I review
   all the code before it reaches production.
-- **Also:** ChatGPT, Cursor, OpenCode, Codex, GitHub Copilot and Gemini.
-- **On my own GPU:** open models with llama.cpp.
+- **Other tools:** ChatGPT, Cursor, OpenCode, Codex and GitHub Copilot.
+- **Other models:** Gemini, DeepSeek, Grok, Kimi, and Qwen, which I run on my own GPU with llama.cpp.
 - **Inside products:** voice assistants, agents that use tools, and language models that score and
   sort data.
 
